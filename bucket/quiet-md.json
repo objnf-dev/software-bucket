@@ -1,13 +1,13 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "A fast, local-first rich-text notes app built with Rust and GPUI",
     "homepage": "https://github.com/s1dashu/quiet-md",
     "license": "MIT",
     "notes": "Requires Windows 10 version 1809 or later.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.0/quiet-md-0.2.0-windows-x64-setup.exe",
-            "hash": "c1b045f82709f700b951cca0adb6a50052152765f433b49215690b471a4122d4"
+            "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.1/quiet-md-0.2.1-windows-x64-setup.exe",
+            "hash": "c0ab38c67cea08076961cafd93c1e50b254abf54996311ca5d1f8854954b5c0b"
         }
     },
     "innosetup": true,
