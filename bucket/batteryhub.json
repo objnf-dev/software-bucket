@@ -1,5 +1,5 @@
 {
-    "version": "2.7",
+    "version": "2.8",
     "description": "Show wireless device battery levels on the Windows taskbar",
     "homepage": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/download/v2.7/BatteryHub-Taskbar-Setup-v2.7.exe",
-            "hash": "1ba7413d547470067be2c89a8cd2dea615cfa0ff8cba5ec6074b2d6f9c2d0125"
+            "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/download/v2.8/BatteryHub-Taskbar-Setup-v2.8.exe",
+            "hash": "4811d1e57d9bffd8d441d4faaa965d31e121ee7df2cdec000afded9c703fd1cd"
         }
     },
     "installer": {
