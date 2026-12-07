@@ -1,12 +1,12 @@
 {
-    "version": "3.21.0",
+    "version": "3.22.0",
     "description": "A lightweight XiaoHongShu desktop client built with Pake",
     "homepage": "https://github.com/tw93/Pake",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tw93/Pake/releases/download/V3.21.0/XiaoHongShu_x64.msi",
-            "hash": "0322a3afaf1957cdcd33efb520d6c48ba663fb0361e923ebe9536e657c8c83e7"
+            "url": "https://github.com/tw93/Pake/releases/download/V3.22.0/XiaoHongShu_x64.msi",
+            "hash": "46c62bc9f8b4b00b1922dd5c3b594f480be1e1da252c2bf1fe95cc2d8a12c526"
         }
     },
     "shortcuts": [
