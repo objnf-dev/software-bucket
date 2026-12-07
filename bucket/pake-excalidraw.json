@@ -1,12 +1,12 @@
 {
-    "version": "3.21.0",
+    "version": "3.22.0",
     "description": "A lightweight Excalidraw desktop client built with Pake",
     "homepage": "https://github.com/tw93/Pake",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tw93/Pake/releases/download/V3.21.0/Excalidraw_x64.msi",
-            "hash": "f9149cd7b62baff7ec512dd24c8191afd1d907ab5e12033976811101312bb006"
+            "url": "https://github.com/tw93/Pake/releases/download/V3.22.0/Excalidraw_x64.msi",
+            "hash": "dd9e7a38f05829aaad12934f810341c23d8fca0b61584f356b57dc4e736a78de"
         }
     },
     "shortcuts": [
