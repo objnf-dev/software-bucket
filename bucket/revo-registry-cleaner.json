@@ -1,10 +1,10 @@
 {
-    "version": "2.2.8",
+    "version": "2.2.9",
     "description": "Clean, tune, and optimize the Windows Registry safely",
     "homepage": "https://www.revouninstaller.com/products/revo-registry-cleaner-free/",
     "license": "Freeware",
-    "url": "https://revoregcleaner.b-cdn.net/rrc228/RRC_FreePortable.zip",
-    "hash": "81cc205134f433fc3f2e0817700c4b66a780bfae42bb70c5da70af9ed79099ab",
+    "url": "https://revoregcleaner.b-cdn.net/rrc229/RRC_FreePortable.zip",
+    "hash": "2ee35eed668cb01a58d400c1cb5421def74fad0ea1ea8395932492882705b341",
     "extract_dir": "Revo Registry Cleaner Portable",
     "bin": "RRCcmd.exe",
     "shortcuts": [
