@@ -1,12 +1,12 @@
 {
-    "version": "3.22.0",
+    "version": "3.23.0",
     "description": "A lightweight X (Twitter) desktop client built with Pake",
     "homepage": "https://github.com/tw93/Pake",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tw93/Pake/releases/download/V3.22.0/Twitter_x64.msi",
-            "hash": "34e5ed39a82ddf1bea4c28544046d606951e2084d82e03f0454b2d7d37aeb844"
+            "url": "https://github.com/tw93/Pake/releases/download/V3.23.0/Twitter_x64.msi",
+            "hash": "2af471d28fdc1dbc2191114e8544ca75fc7913116e272e175cdd5dfab143cba2"
         }
     },
     "shortcuts": [
