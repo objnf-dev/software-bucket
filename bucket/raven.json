@@ -1,5 +1,5 @@
 {
-    "version": "1.1.2.1",
+    "version": "1.2.0.0",
     "description": "A free, open-source alternative Microsoft Store client for Windows",
     "homepage": "https://github.com/mjishnu/Raven",
     "license": "Apache-2.0",
@@ -9,16 +9,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mjishnu/Raven/releases/download/v1.1.2.1/Raven-v1.1.2.1-win-x64-self-contained.zip",
-            "hash": "56a57095d71000f95315a7641e484d344f2c91afab08f4b4e9e1872a1c699767"
+            "url": "https://github.com/mjishnu/Raven/releases/download/v1.2.0.0/Raven-v1.2.0.0-win-x64-self-contained.zip",
+            "hash": "64eb233fd48b4f2be69e46539c5a83c4ed43f9deaff22cd2ceb48ebf28782abc"
         },
         "32bit": {
-            "url": "https://github.com/mjishnu/Raven/releases/download/v1.1.2.1/Raven-v1.1.2.1-win-x86-self-contained.zip",
-            "hash": "e7a9d6428d88acff33c8897081f2a7ef7b55d807e6de4f12c1580cbcf13010b9"
+            "url": "https://github.com/mjishnu/Raven/releases/download/v1.2.0.0/Raven-v1.2.0.0-win-x86-self-contained.zip",
+            "hash": "9a767849b76ad743bb7a79e893a01a9b3e9b6af4e714add887c8f8619a19d507"
         },
         "arm64": {
-            "url": "https://github.com/mjishnu/Raven/releases/download/v1.1.2.1/Raven-v1.1.2.1-win-arm64-self-contained.zip",
-            "hash": "1a1cfb8a81653e000878cca4cb9107e1bfed4a5b611bf933c91082136642ac53"
+            "url": "https://github.com/mjishnu/Raven/releases/download/v1.2.0.0/Raven-v1.2.0.0-win-arm64-self-contained.zip",
+            "hash": "42af1e7274162d2f8af4956d7e6e5417c3a56ccb979adb328b1d29f1a9308bd3"
         }
     },
     "shortcuts": [
