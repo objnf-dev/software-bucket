@@ -5,8 +5,8 @@
     "license": "MIT",
     "notes": [
         "Requires an NVIDIA Blackwell GPU (sm_120 on x64, sm_121 on arm64), an R580+ driver, and CUDA 13 cuBLAS DLLs (cublas64_13.dll and cublasLt64_13.dll) beside basalt.exe or on PATH.",
-        "Run 'uv sync' in $dir to create the Python environment before starting 'basalt serve' (install uv with 'scoop install uv'). Rerun it after updating Basalt.",
-        "A starter basalt_config.json is created and 'models' is persisted; download a compatible model pack into $dir\\models before starting the server."
+        "'.venv', 'models' and 'basalt_config.json' are persisted across updates. If uv is installed, 'uv sync --locked' runs after install and update; otherwise install uv with 'scoop install uv' and run 'uv sync --locked' in $dir.",
+        "A starter basalt_config.json is created; download a compatible model pack into $dir\\models before starting the server."
     ],
     "suggest": {
         "uv": "main/uv"
@@ -24,6 +24,7 @@
         }
     },
     "pre_install": "if (!(Test-Path -LiteralPath \"$persist_dir\\basalt_config.json\")) { Set-Content -LiteralPath \"$dir\\basalt_config.json\" -Encoding Ascii -Value '{\"version\":2,\"models\":[{\"model\":\"models/Qwen4-35B-A3B-NVFP4.basalt\",\"alias\":\"qwen4\",\"gpu\":0,\"kv\":\"int8\",\"max-context\":8192}],\"server\":{\"port\":8080}}' }",
+    "post_install": "if (Get-Command uv -ErrorAction SilentlyContinue) { Push-Location $dir; try { uv sync --locked } finally { Pop-Location } } else { Write-Host 'uv was not found; install it with scoop install uv, then run uv sync --locked in $dir' -ForegroundColor Yellow }",
     "bin": [
         "bin\\basalt.exe",
         "bin\\basalt-bench.exe",
@@ -31,6 +32,7 @@
         "bin\\basalt-vision.exe"
     ],
     "persist": [
+        ".venv",
         "models",
         "basalt_config.json"
     ],
