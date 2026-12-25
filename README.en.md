@@ -22,6 +22,7 @@ A personal bucket for [Scoop](https://scoop.sh), the Windows command-line instal
 | [`pfstat`](https://github.com/objnf-dev/windows-pagefile-viewer) | View Windows pagefile usage in a Linux swap-style table. |
 | [`raven`](https://github.com/mjishnu/Raven) | A free, open-source alternative Microsoft Store client for Windows. |
 | [`revo-registry-cleaner`](https://www.revouninstaller.com/products/revo-registry-cleaner-free/) | Clean, tune, and optimize the Windows Registry safely. |
+| [`touchuilaunch`](https://github.com/Jerry12228/TouchUILaunch) | A launcher that enables Touch UI in multiple PC games. |
 | [`vda-off`](https://github.com/objnf-dev/software-bucket/blob/master/scripts/vda-off.ps1) | Disable GameViewer, MuMu, and Oray virtual display adapters. |
 
 ## Installation

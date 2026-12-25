@@ -22,6 +22,7 @@
 | [`pfstat`](https://github.com/objnf-dev/windows-pagefile-viewer) | 以类似 Linux swap 的表格形式查看 Windows 页面文件使用情况。 |
 | [`raven`](https://github.com/mjishnu/Raven) | Windows 上免费、开源的 Microsoft Store 替代客户端。 |
 | [`revo-registry-cleaner`](https://www.revouninstaller.com/products/revo-registry-cleaner-free/) | 安全地清理、调整和优化 Windows 注册表。 |
+| [`touchuilaunch`](https://github.com/Jerry12228/TouchUILaunch) | 为多款 PC 游戏启用触控界面（TouchUI）的启动器。 |
 | [`vda-off`](https://github.com/objnf-dev/software-bucket/blob/master/scripts/vda-off.ps1) | 禁用 网易 UU 远程、MuMu 模拟器和向日葵远程虚拟显示适配器。 |
 
 ## 安装

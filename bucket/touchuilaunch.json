@@ -1,0 +1,30 @@
+{
+    "version": "0.6.3",
+    "description": "A launcher that supports starting TouchUI for multiple PC games",
+    "homepage": "https://github.com/Jerry12228/TouchUILaunch",
+    "license": "GPL-3.0",
+    "notes": [
+        "Run 'touchuilaunch --help' for usage; a game executable path is normally required via --game.",
+        "This is the standard edition; independent NTE login requires the nte-login archive from the releases page.",
+        "Third-party game tool: read the upstream risk notice and disclaimer before use."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/0.6.3/TouchUILaunch-v0.6.3-win-x64-standard.zip",
+            "hash": "2ea4620f27d9eb192fda807da6cd3fb6bae067ad24007f6dd290c1c23393a14d"
+        }
+    },
+    "bin": "TouchUILaunch.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/$version/TouchUILaunch-v$version-win-x64-standard.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/$version/SHA256SUMS.txt",
+            "regex": "$sha256\\s+TouchUILaunch-v$version-win-x64-standard\\.zip"
+        }
+    }
+}
