@@ -20,7 +20,6 @@
 | [`pake-twitter`](https://github.com/tw93/Pake) | 基于 Pake 构建的轻量级 X（Twitter）桌面客户端。 |
 | [`pake-xiaohongshu`](https://github.com/tw93/Pake) | 基于 Pake 构建的轻量级小红书桌面客户端。 |
 | [`pfstat`](https://github.com/objnf-dev/windows-pagefile-viewer) | 以类似 Linux swap 的表格形式查看 Windows 页面文件使用情况。 |
-| [`quiet-md`](https://github.com/s1dashu/quiet-md) | 使用 Rust 和 GPUI 构建的快速、本地优先的富文本笔记应用。 |
 | [`raven`](https://github.com/mjishnu/Raven) | Windows 上免费、开源的 Microsoft Store 替代客户端。 |
 | [`revo-registry-cleaner`](https://www.revouninstaller.com/products/revo-registry-cleaner-free/) | 安全地清理、调整和优化 Windows 注册表。 |
 | [`vda-off`](https://github.com/objnf-dev/software-bucket/blob/master/scripts/vda-off.ps1) | 禁用 网易 UU 远程、MuMu 模拟器和向日葵远程虚拟显示适配器。 |
