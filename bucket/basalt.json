@@ -4,8 +4,8 @@
     "homepage": "https://github.com/jesdga95/basalt",
     "license": "MIT",
     "notes": [
-        "Requires an NVIDIA Blackwell GPU (sm_120 on x64, sm_121 on arm64), an R580+ driver, and CUDA 13 cuBLAS DLLs (cublas64_13.dll and cublasLt64_13.dll) beside basalt.exe or on PATH.",
-        "'.venv', 'models' and 'basalt_config.json' are persisted across updates. If uv is installed, 'uv sync --locked' runs after install and update; otherwise install uv with 'scoop install uv' and run 'uv sync --locked' in $dir.",
+        "Requires an NVIDIA Blackwell GPU (sm_120 on x64, sm_121 on arm64), an R580+ driver, and CUDA 13 cuBLAS DLLs. On x64, nvidia-cublas 13.0.2.14 is installed into the persisted .venv and its DLL directory is added to PATH; on arm64, place cublas64_13.dll and cublasLt64_13.dll in $dir\\cuda (persisted and added to PATH) or anywhere on PATH.",
+        "'cuda', '.venv', 'models' and 'basalt_config.json' are persisted across updates. If uv is installed, the Python environment is synced and the x64 cuBLAS wheel is installed after install and update; otherwise install uv with 'scoop install uv', then run 'uv sync --locked --inexact' in $dir (x64: also 'uv pip install --python .venv\\Scripts\\python.exe nvidia-cublas==13.0.2.14').",
         "A starter basalt_config.json is created; download a compatible model pack into $dir\\models before starting the server."
     ],
     "suggest": {
@@ -15,16 +15,40 @@
         "64bit": {
             "url": "https://github.com/jesdga95/basalt/releases/download/v0.11.0/basalt-v0.11.0-windows-x64.zip",
             "hash": "9858b53058cb57808cb44b49049cc90360767dee3efe430eceeefa06fdb1db65",
-            "extract_dir": "basalt-v0.11.0-windows-x64"
+            "extract_dir": "basalt-v0.11.0-windows-x64",
+            "env_add_path": [
+                ".venv\\Lib\\site-packages\\nvidia\\cu13\\bin\\x86_64"
+            ],
+            "post_install": [
+                "if (Get-Command uv -ErrorAction SilentlyContinue) {",
+                "    Push-Location $dir",
+                "    try {",
+                "        uv sync --locked --inexact",
+                "        uv pip install --python .venv\\Scripts\\python.exe nvidia-cublas==13.0.2.14",
+                "    } finally { Pop-Location }",
+                "} else {",
+                "    Write-Host 'uv was not found; install it with scoop install uv, then run uv sync --locked --inexact and uv pip install --python .venv\\Scripts\\python.exe nvidia-cublas==13.0.2.14 in the Basalt app directory.' -ForegroundColor Yellow",
+                "}"
+            ]
         },
         "arm64": {
             "url": "https://github.com/jesdga95/basalt/releases/download/v0.11.0/basalt-v0.11.0-windows-arm64.zip",
             "hash": "ea50cdd760b3433482ca5d22a0e5e05864d06523fc2e59cc18e4d6fd2f894dfc",
-            "extract_dir": "basalt-v0.11.0-windows-arm64"
+            "extract_dir": "basalt-v0.11.0-windows-arm64",
+            "env_add_path": [
+                "cuda"
+            ],
+            "post_install": [
+                "if (Get-Command uv -ErrorAction SilentlyContinue) {",
+                "    Push-Location $dir",
+                "    try { uv sync --locked --inexact } finally { Pop-Location }",
+                "} else {",
+                "    Write-Host 'uv was not found; install it with scoop install uv, then run uv sync --locked --inexact in the Basalt app directory.' -ForegroundColor Yellow",
+                "}"
+            ]
         }
     },
     "pre_install": "if (!(Test-Path -LiteralPath \"$persist_dir\\basalt_config.json\")) { Set-Content -LiteralPath \"$dir\\basalt_config.json\" -Encoding Ascii -Value '{\"version\":2,\"models\":[{\"model\":\"models/Qwen4-35B-A3B-NVFP4.basalt\",\"alias\":\"qwen4\",\"gpu\":0,\"kv\":\"int8\",\"max-context\":8192}],\"server\":{\"port\":8080}}' }",
-    "post_install": "if (Get-Command uv -ErrorAction SilentlyContinue) { Push-Location $dir; try { uv sync --locked } finally { Pop-Location } } else { Write-Host 'uv was not found; install it with scoop install uv, then run uv sync --locked in $dir' -ForegroundColor Yellow }",
     "bin": [
         "bin\\basalt.exe",
         "bin\\basalt-bench.exe",
@@ -32,6 +56,7 @@
         "bin\\basalt-vision.exe"
     ],
     "persist": [
+        "cuda",
         ".venv",
         "models",
         "basalt_config.json"
