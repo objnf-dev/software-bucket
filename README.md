@@ -8,6 +8,7 @@
 
 | 软件包 | 描述 |
 | --- | --- |
+| [`basalt`](https://github.com/jesdga95/basalt) | 针对 NVIDIA Blackwell 优化的本地推理引擎。 |
 | [`batteryhub`](https://github.com/ferloom/Wireless-Device-Battery-Monitor) | 在 Windows 任务栏显示无线设备的电量。 |
 | [`easylpac`](https://github.com/creamlike1024/EasyLPAC) | 用于管理 eUICC 上 eSIM 的图形界面 LPA。 |
 | [`hapsign`](https://github.com/guantw/HapSign) | 自动为 HarmonyOS HAP 包进行调试签名和安装。 |

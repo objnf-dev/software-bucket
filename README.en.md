@@ -8,6 +8,7 @@ A personal bucket for [Scoop](https://scoop.sh), the Windows command-line instal
 
 | Package | Description |
 | --- | --- |
+| [`basalt`](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackwell. |
 | [`batteryhub`](https://github.com/ferloom/Wireless-Device-Battery-Monitor) | Show wireless device battery levels on the Windows taskbar. |
 | [`easylpac`](https://github.com/creamlike1024/EasyLPAC) | A GUI LPA for managing eSIMs on removable eUICCs. |
 | [`hapsign`](https://github.com/guantw/HapSign) | Auto debug-signing and installation of HarmonyOS HAP packages. |
