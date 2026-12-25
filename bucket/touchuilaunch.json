@@ -1,8 +1,8 @@
-{
-    "version": "0.6.3",
-    "description": "A launcher that supports starting TouchUI for multiple PC games",
-    "homepage": "https://github.com/Jerry12228/TouchUILaunch",
-    "license": "GPL-3.0",
+{
+    "version": "0.6.3",
+    "description": "A launcher that supports starting TouchUI for multiple PC games",
+    "homepage": "https://github.com/Jerry12228/TouchUILaunch",
+    "license": "GPL-3.0",
     "notes": [
         "Run 'touchuilaunch --help' for usage; a game executable path is normally required via --game.",
         "Includes the NTE login host (nte-login edition), covering all standard use cases.",
@@ -11,20 +11,20 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/0.6.3/TouchUILaunch-v0.6.3-win-x64-nte-login.zip",
-            "hash": "26fed8113563acff6e9dbb500ad9a7c93a761d1dd28047b4ad7e97272723be63"
-        }
-    },
-    "bin": "TouchUILaunch.exe",
-    "checkver": "github",
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
+            "hash": "26fed8113563acff6e9dbb500ad9a7c93a761d1dd28047b4ad7e97272723be63"
+        }
+    },
+    "bin": "TouchUILaunch.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
                 "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/$version/TouchUILaunch-v$version-win-x64-nte-login.zip"
             }
         },
         "hash": {
             "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/$version/SHA256SUMS.txt",
-            "regex": "$sha256\\s+TouchUILaunch-v$version-win-x64-nte-login\\.zip"
-        }
-    }
-}
+            "regex": "$sha256\\s+TouchUILaunch-v$version-win-x64-nte-login\\.zip"
+        }
+    }
+}

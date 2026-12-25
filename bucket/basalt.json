@@ -1,60 +1,60 @@
-{
-    "version": "0.11.0",
-    "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "homepage": "https://github.com/jesdga95/basalt",
-    "license": "MIT",
-    "notes": [
-        "Requires an NVIDIA Blackwell GPU (sm_120 on x64, sm_121 on arm64), an R580+ driver, and CUDA 13 cuBLAS DLLs (cublas64_13.dll and cublasLt64_13.dll) beside basalt.exe or on PATH.",
-        "'.venv', 'models' and 'basalt_config.json' are persisted across updates. If uv is installed, 'uv sync --locked' runs after install and update; otherwise install uv with 'scoop install uv' and run 'uv sync --locked' in $dir.",
-        "A starter basalt_config.json is created; download a compatible model pack into $dir\\models before starting the server."
-    ],
-    "suggest": {
-        "uv": "main/uv"
-    },
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/jesdga95/basalt/releases/download/v0.11.0/basalt-v0.11.0-windows-x64.zip",
-            "hash": "9858b53058cb57808cb44b49049cc90360767dee3efe430eceeefa06fdb1db65",
-            "extract_dir": "basalt-v0.11.0-windows-x64"
-        },
-        "arm64": {
-            "url": "https://github.com/jesdga95/basalt/releases/download/v0.11.0/basalt-v0.11.0-windows-arm64.zip",
-            "hash": "ea50cdd760b3433482ca5d22a0e5e05864d06523fc2e59cc18e4d6fd2f894dfc",
-            "extract_dir": "basalt-v0.11.0-windows-arm64"
-        }
-    },
-    "pre_install": "if (!(Test-Path -LiteralPath \"$persist_dir\\basalt_config.json\")) { Set-Content -LiteralPath \"$dir\\basalt_config.json\" -Encoding Ascii -Value '{\"version\":2,\"models\":[{\"model\":\"models/Qwen4-35B-A3B-NVFP4.basalt\",\"alias\":\"qwen4\",\"gpu\":0,\"kv\":\"int8\",\"max-context\":8192}],\"server\":{\"port\":8080}}' }",
-    "post_install": "if (Get-Command uv -ErrorAction SilentlyContinue) { Push-Location $dir; try { uv sync --locked } finally { Pop-Location } } else { Write-Host 'uv was not found; install it with scoop install uv, then run uv sync --locked in $dir' -ForegroundColor Yellow }",
-    "bin": [
-        "bin\\basalt.exe",
-        "bin\\basalt-bench.exe",
-        "bin\\basalt-device.exe",
-        "bin\\basalt-vision.exe"
-    ],
-    "persist": [
-        ".venv",
-        "models",
-        "basalt_config.json"
-    ],
-    "checkver": "github",
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-x64.zip",
-                "extract_dir": "basalt-v$version-windows-x64",
-                "hash": {
-                    "url": "https://github.com/jesdga95/basalt/releases/download/v$version/release.json",
-                    "regex": "(?s)\"platform\":\\s*\"windows-x64\".*?\"sha256\":\\s*\"$sha256\""
-                }
-            },
-            "arm64": {
-                "url": "https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-arm64.zip",
-                "extract_dir": "basalt-v$version-windows-arm64",
-                "hash": {
-                    "url": "https://github.com/jesdga95/basalt/releases/download/v$version/release.json",
-                    "regex": "(?s)\"platform\":\\s*\"windows-arm64\".*?\"sha256\":\\s*\"$sha256\""
-                }
-            }
-        }
-    }
-}
+{
+    "version": "0.11.0",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "homepage": "https://github.com/jesdga95/basalt",
+    "license": "MIT",
+    "notes": [
+        "Requires an NVIDIA Blackwell GPU (sm_120 on x64, sm_121 on arm64), an R580+ driver, and CUDA 13 cuBLAS DLLs (cublas64_13.dll and cublasLt64_13.dll) beside basalt.exe or on PATH.",
+        "'.venv', 'models' and 'basalt_config.json' are persisted across updates. If uv is installed, 'uv sync --locked' runs after install and update; otherwise install uv with 'scoop install uv' and run 'uv sync --locked' in $dir.",
+        "A starter basalt_config.json is created; download a compatible model pack into $dir\\models before starting the server."
+    ],
+    "suggest": {
+        "uv": "main/uv"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/jesdga95/basalt/releases/download/v0.11.0/basalt-v0.11.0-windows-x64.zip",
+            "hash": "9858b53058cb57808cb44b49049cc90360767dee3efe430eceeefa06fdb1db65",
+            "extract_dir": "basalt-v0.11.0-windows-x64"
+        },
+        "arm64": {
+            "url": "https://github.com/jesdga95/basalt/releases/download/v0.11.0/basalt-v0.11.0-windows-arm64.zip",
+            "hash": "ea50cdd760b3433482ca5d22a0e5e05864d06523fc2e59cc18e4d6fd2f894dfc",
+            "extract_dir": "basalt-v0.11.0-windows-arm64"
+        }
+    },
+    "pre_install": "if (!(Test-Path -LiteralPath \"$persist_dir\\basalt_config.json\")) { Set-Content -LiteralPath \"$dir\\basalt_config.json\" -Encoding Ascii -Value '{\"version\":2,\"models\":[{\"model\":\"models/Qwen4-35B-A3B-NVFP4.basalt\",\"alias\":\"qwen4\",\"gpu\":0,\"kv\":\"int8\",\"max-context\":8192}],\"server\":{\"port\":8080}}' }",
+    "post_install": "if (Get-Command uv -ErrorAction SilentlyContinue) { Push-Location $dir; try { uv sync --locked } finally { Pop-Location } } else { Write-Host 'uv was not found; install it with scoop install uv, then run uv sync --locked in $dir' -ForegroundColor Yellow }",
+    "bin": [
+        "bin\\basalt.exe",
+        "bin\\basalt-bench.exe",
+        "bin\\basalt-device.exe",
+        "bin\\basalt-vision.exe"
+    ],
+    "persist": [
+        ".venv",
+        "models",
+        "basalt_config.json"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-x64.zip",
+                "extract_dir": "basalt-v$version-windows-x64",
+                "hash": {
+                    "url": "https://github.com/jesdga95/basalt/releases/download/v$version/release.json",
+                    "regex": "(?s)\"platform\":\\s*\"windows-x64\".*?\"sha256\":\\s*\"$sha256\""
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/jesdga95/basalt/releases/download/v$version/basalt-v$version-windows-arm64.zip",
+                "extract_dir": "basalt-v$version-windows-arm64",
+                "hash": {
+                    "url": "https://github.com/jesdga95/basalt/releases/download/v$version/release.json",
+                    "regex": "(?s)\"platform\":\\s*\"windows-arm64\".*?\"sha256\":\\s*\"$sha256\""
+                }
+            }
+        }
+    }
+}
