@@ -1,5 +1,5 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "description": "A launcher that supports starting TouchUI for multiple PC games",
     "homepage": "https://github.com/Jerry12228/TouchUILaunch",
     "license": "GPL-3.0",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/0.7.0/TouchUILaunch-v0.7.0-win-x64-nte-login.zip",
-            "hash": "288da030422269229bab737ec2a906b5ee4a9a97a4bcd0c5f1fb063a6173240e"
+            "url": "https://github.com/Jerry12228/TouchUILaunch/releases/download/0.7.1/TouchUILaunch-v0.7.1-win-x64-nte-login.zip",
+            "hash": "372f953000a72953ebeacb236de2b311339e6d889c2d381373515ebf3ddb62c6"
         }
     },
     "bin": "TouchUILaunch.exe",
